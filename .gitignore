@@ -1,0 +1,31 @@
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# Build outputs
+bin/
+obj/
+
+# NuGet (packages folder is used by packages.config projects)
+packages/
+*.nupkg
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Local scratch from this repo
+.dotnet_home/
+tmp_*/
+tmp_out/
